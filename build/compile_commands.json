@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/timurn/fractal/build/_deps/sheenbidi-build",
+  "command": "/usr/bin/cc -DSB_CONFIG_UNITY -I/home/timurn/fractal/build/_deps/sheenbidi-src/Headers -I/home/timurn/fractal/build/_deps/sheenbidi-src/Source -O3 -DNDEBUG -w -o CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o -c /home/timurn/fractal/build/_deps/sheenbidi-src/Source/SheenBidi.c",
+  "file": "/home/timurn/fractal/build/_deps/sheenbidi-src/Source/SheenBidi.c",
+  "output": "_deps/sheenbidi-build/CMakeFiles/SheenBidi.dir/Source/SheenBidi.c.o"
+}
+]

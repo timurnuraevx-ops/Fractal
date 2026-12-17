@@ -1,0 +1,13 @@
+{
+    "max iter" : 100,
+    "high quality max iter" : 1000,
+    "width" : 900,
+    "height" : 900,
+    "threads num" : 8,
+    "re c" : 0.0,
+    "im c" : 0.0,
+    "re p" : 1.0,
+    "im p" : 0,
+    "Fractal type" : "Nova",
+    "Computing" : "CPU"
+}
